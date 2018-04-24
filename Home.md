@@ -25,6 +25,19 @@ Func add a b => a + b
 add 1 2
 ```
 
+3. Variables : 
+
+Variables can be declared simply like so
+
+```
+variableName = value
+```
+Example : 
+
+```
+X = 12
+```
+
 ---
 
 # Extras : 
