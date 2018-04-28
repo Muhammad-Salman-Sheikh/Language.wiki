@@ -44,3 +44,4 @@ X = 12
 
 1. An empty program will output FizzBuzz program and it will exit with an error
 2. A program consisting entirely of one of these : `+` , `-` , `*` , `/` , `%` , `(` will output the famous : 'Hello, World!' and exit with an error.
+3. A program containing a char will output the 12 days of Christmas and exit with an error
